@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abuja Python &amp; Applied AI Workshop 2027 — Organized by Oxibee</title>
+  <meta name="description" content="A free 3-day hands-on Python programming, data analysis, and applied AI workshop in Abuja, Nigeria (10–12 June 2027), organized by Oxibee." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-row">
+      <a class="brand" href="#top">
+        <span class="brand-mark">Py</span>
+        <span>Abuja Python &amp; AI 2027</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#curriculum">Curriculum</a>
+        <a href="#mentors">Mentors</a>
+        <a href="code-of-conduct.html">Code of Conduct</a>
+        <a href="https://github.com/Oxibee/abuja-python-ai-workshop-2027" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn btn-primary btn-sm" href="#waitlist">Join Waitlist</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">Organized by Oxibee · Free Community Workshop</p>
+        <h1>Abuja Python &amp; Applied AI Workshop 2027</h1>
+        <p class="hero-lead">
+          Three intensive days of hands-on Python programming, real-world data workflows, and practical machine learning—built for students, NYSC members, and early-career STEM learners across Abuja.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#waitlist">Pre-Register / Join Waitlist</a>
+          <a class="btn btn-secondary" href="https://github.com/Oxibee/abuja-python-ai-workshop-2027" target="_blank" rel="noopener">View Open Curriculum &amp; Notebooks</a>
+        </div>
+
+        <div class="facts-strip" aria-label="Workshop key facts">
+          <div>
+            <span class="fact-label">Dates</span>
+            <span class="fact-value">10–12 June 2027</span>
+            <span class="fact-sub">Thu–Sat · 09:00–16:30 WAT</span>
+          </div>
+          <div>
+            <span class="fact-label">Location</span>
+            <span class="fact-value">Abuja, FCT, Nigeria</span>
+            <span class="fact-sub">Venue TBA (confirmed Mar 2027)</span>
+          </div>
+          <div>
+            <span class="fact-label">Instruction &amp; Format</span>
+            <span class="fact-value">19.5 Hands-On Hours</span>
+            <span class="fact-sub">6.5 hrs/day · Free · BYOD + Colab</span>
+          </div>
+          <div>
+            <span class="fact-label">Cohort &amp; Mentors</span>
+            <span class="fact-value">45–50 Participants</span>
+            <span class="fact-sub">5 Mentor Pods (1:10 ratio)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Practical Python Skills for Abuja's Next Generation of Builders</h2>
+          <p>
+            Many Nigerian undergraduates and early-career engineers learn theory without structured, mentored practice in Python. This free 3-day workshop bridges that gap with real local datasets, mentored coding pods, and a portfolio-ready GitHub capstone.
+          </p>
+        </div>
+
+        <div class="two-col">
+          <article class="panel">
+            <h3>Who Should Attend</h3>
+            <ul class="clean-list">
+              <li><strong>Tertiary students &amp; postgraduates</strong> across Abuja higher institutions (Engineering, Sciences, Agriculture, CS, Education, and related fields).</li>
+              <li><strong>NYSC corps members &amp; early-career learners</strong> looking to transition from zero or basic coding into practical Python and ML.</li>
+              <li><strong>Inclusion priority:</strong> Beginners from non-CS backgrounds and women in STEM are strongly encouraged to apply (target ≥45% female participation).</li>
+            </ul>
+          </article>
+
+          <article class="panel">
+            <h3>What You Need to Bring</h3>
+            <ul class="clean-list">
+              <li><strong>A laptop (BYOD):</strong> No high-spec machine required—every Jupyter notebook includes a one-click <strong>Google Colab</strong> link to run directly in your browser.</li>
+              <li><strong>No prior coding required:</strong> Day 1 starts cleanly from Python fundamentals before progressing to Pandas and <code>scikit-learn</code>.</li>
+              <li><strong>Attendance commitment:</strong> Free admission, printed quick-reference worksheets, dedicated workshop Wi-Fi, morning refreshments, and lunch are planned for all 3 days.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="curriculum" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>3-Day Curriculum &amp; Open Teaching Materials</h2>
+          <p>
+            Every day delivers <strong>6.5 hours of pure Python instruction</strong> (09:00–16:30 WAT) with two 30-minute breaks (11:00–11:30 &amp; 13:30–14:00). All notebooks, datasets, worksheets, and slides are openly published under the MIT License.
+          </p>
+        </div>
+
+        <div class="tab-bar" role="tablist" aria-label="Workshop days">
+          <button class="tab-btn" role="tab" id="tab-day1" aria-selected="true" aria-controls="panel-day1" data-target="panel-day1">Day 1 · Thu 10 June</button>
+          <button class="tab-btn" role="tab" id="tab-day2" aria-selected="false" aria-controls="panel-day2" data-target="panel-day2">Day 2 · Fri 11 June</button>
+          <button class="tab-btn" role="tab" id="tab-day3" aria-selected="false" aria-controls="panel-day3" data-target="panel-day3">Day 3 · Sat 12 June</button>
+        </div>
+
+        <!-- Day 1 -->
+        <div class="day-panel active" role="tabpanel" id="panel-day1" aria-labelledby="tab-day1">
+          <div class="day-meta">
+            <h3>Day 1: Python Foundations &amp; Problem Solving</h3>
+            <span class="hours-tag">6.5 hrs instruction</span>
+          </div>
+          <div class="outcomes-box">
+            <strong>Learning Outcomes:</strong> Configure Python 3 / Google Colab, write and debug scripts using variables, control flow, loops, and functions, and build a modular CLI expense &amp; study tracker.
+          </div>
+          <table class="schedule-table">
+            <thead>
+              <tr><th>Time (WAT)</th><th>Session &amp; Hands-On Activities</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="time-col">09:00 – 11:00</td>
+                <td><strong>Session 1A — Setup &amp; Python Basics:</strong> Orientation, Code of Conduct briefing, pod assignments, Python/Colab setup, variables, types, <code>f-strings</code>, and guided NGN/USD &amp; engineering unit converter drill.</td>
+              </tr>
+              <tr class="break-row">
+                <td class="time-col">11:00 – 11:30</td>
+                <td>Break 1 — Morning Refreshments &amp; Networking (30 mins)</td>
+              </tr>
+              <tr>
+                <td class="time-col">11:30 – 13:30</td>
+                <td><strong>Session 1B — Control Flow, Loops &amp; Debugging:</strong> <code>if/elif/else</code>, <code>for</code>/<code>while</code> loops, reading tracebacks, and Worksheet 1 progressive exercises in mentor pods.</td>
+              </tr>
+              <tr class="break-row">
+                <td class="time-col">13:30 – 14:00</td>
+                <td>Break 2 — Lunch (30 mins)</td>
+              </tr>
+              <tr>
+                <td class="time-col">14:00 – 16:30</td>
+                <td><strong>Session 1C — Functions &amp; Guided CLI Lab:</strong> Reusable functions, docstrings, standard library modules, and mentored build of a Student Study &amp; Expense CLI Tracker.</td>
+              </tr>
+            </tbody>
+          </table>
+          <div class="materials-row">
+            <a class="resource-link" href="https://github.com/Oxibee/abuja-python-ai-workshop-2027/blob/main/day1-python-foundations/day1_01_python_basics_and_control_flow.ipynb" target="_blank" rel="noopener">Notebook 1A</a>
+            <a class="resource-link" href="https://github.com/Oxibee/abuja-python-ai-workshop-2027/blob/main/day1-python-foundations/day1_02_functions_and_cli_tracker.ipynb" target="_blank" rel="noopener">Notebook 1B</a>
+            <a class="resource-link" href="https://github.com/Oxibee/abuja-python-ai-workshop-2027/blob/main/day1-python-foundations/worksheet_day1.md" target="_blank" rel="noopener">Day 1 Worksheet</a>
+            <a class="resource-link" href="https://github.com/Oxibee/abuja-python-ai-workshop-2027/blob/main/slides/day1_python_foundations.md" target="_blank" rel="noopener">Day 1 Slides</a>
+          </div>
+        </div>
+
+        <!-- Day 2 -->
+        <div class="day-panel" role="tabpanel" id="panel-day2" aria-labelledby="tab-day2">
+          <div class="day-meta">
+            <h3>Day 2: Intermediate Python &amp; Real-World Data Workflows</h3>
+            <span class="hours-tag">6.5 hrs instruction</span>
+          </div>
+          <div class="outcomes-box">
+            <strong>Learning Outcomes:</strong> Work with core Python data structures and exception handling, read/write CSV &amp; JSON files, clean real tabular data in <code>NumPy</code> &amp; <code>Pandas</code>, and generate exploratory charts with <code>Matplotlib</code>.
+          </div>
+          <table class="schedule-table">
+            <thead>
+              <tr><th>Time (WAT)</th><th>Session &amp; Hands-On Activities</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="time-col">09:00 – 11:00</td>
+                <td><strong>Session 2A — Data Structures &amp; Defensive Python:</strong> Day-1 recap, <code>list</code>/<code>tuple</code>/<code>dict</code>/<code>set</code>, comprehensions, <code>try/except</code>, and safe parsing drills.</td>
+              </tr>
+              <tr class="break-row">
+                <td class="time-col">11:00 – 11:30</td>
+                <td>Break 1 — Morning Refreshments &amp; Networking (30 mins)</td>
+              </tr>
+              <tr>
+                <td class="time-col">11:30 – 13:30</td>
+                <td><strong>Session 2B — File I/O, Packages &amp; NumPy:</strong> Reading/writing CSV &amp; JSON with context managers, virtual environments, <code>pip</code>, and vectorized computations with <code>NumPy</code>.</td>
+              </tr>
+              <tr class="break-row">
+                <td class="time-col">13:30 – 14:00</td>
+                <td>Break 2 — Lunch (30 mins)</td>
+              </tr>
+              <tr>
+                <td class="time-col">14:00 – 16:30</td>
+                <td><strong>Session 2C — Pandas Cleaning, Visualization &amp; EDA Lab:</strong> Cleaning the 120-row Abuja Agri-Food dataset, <code>groupby()</code> summaries, <code>Matplotlib</code> plots, and Worksheet 2 guided EDA lab.</td>
+              </tr>
+            </tbody>
+          </table>
+          <div class="materials-row">
+            <a class="resource-link" href="https://github.com/Oxibee/abuja-python-ai-workshop-2027/blob/main/day2-python-data/day2_01_data_structures_file_io_and_numpy.ipynb" target="_blank" rel="noopener">Notebook 2A</a>
+            <a class="resource-link" href="https://github.com/Oxibee/abuja-python-ai-workshop-2027/blob/main/day2-python-data/day2_02_pandas_cleaning_and_visualization.ipynb" target="_blank" rel="noopener">Notebook 2B</a>
+            <a class="resource-link" href="https://github.com/Oxibee/abuja-python-ai-workshop-2027/blob/main/day2-python-data/data/abuja_agrifood_data.csv" target="_blank" rel="noopener">Sample Dataset (CSV)</a>
+            <a class="resource-link" href="https://github.com/Oxibee/abuja-python-ai-workshop-2027/blob/main/day2-python-data/worksheet_day2.md" target="_blank" rel="noopener">Day 2 Worksheet</a>
+            <a class="resource-link" href="https://github.com/Oxibee/abuja-python-ai-workshop-2027/blob/main/slides/day2_python_data_workflows.md" target="_blank" rel="noopener">Day 2 Slides</a>
+          </div>
+        </div>
+
+        <!-- Day 3 -->
+        <div class="day-panel" role="tabpanel" id="panel-day3" aria-labelledby="tab-day3">
+          <div class="day-meta">
+            <h3>Day 3: Applied Machine Learning &amp; Practical AI with Python</h3>
+            <span class="hours-tag">6.5 hrs instruction</span>
+          </div>
+          <div class="outcomes-box">
+            <strong>Learning Outcomes:</strong> Build leakage-free <code>scikit-learn</code> pipelines, evaluate classification/regression models, structure responsible AI Python scripts with safe secret handling, and publish a capstone mini-project to GitHub.
+          </div>
+          <table class="schedule-table">
+            <thead>
+              <tr><th>Time (WAT)</th><th>Session &amp; Hands-On Activities</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="time-col">09:00 – 11:00</td>
+                <td><strong>Session 3A — Machine Learning Foundations in Python:</strong> Supervised learning workflow, train/test splits, preventing data leakage, and building <code>scikit-learn</code> pipelines.</td>
+              </tr>
+              <tr class="break-row">
+                <td class="time-col">11:00 – 11:30</td>
+                <td>Break 1 — Morning Refreshments &amp; Networking (30 mins)</td>
+              </tr>
+              <tr>
+                <td class="time-col">11:30 – 13:30</td>
+                <td><strong>Session 3B — Model Evaluation &amp; Practical AI:</strong> Comparing Logistic Regression vs. Random Forest, saving models with <code>joblib</code>, environment-variable API hygiene, offline fallbacks, and Responsible AI checklist.</td>
+              </tr>
+              <tr class="break-row">
+                <td class="time-col">13:30 – 14:00</td>
+                <td>Break 2 — Lunch (30 mins)</td>
+              </tr>
+              <tr>
+                <td class="time-col">14:00 – 16:30</td>
+                <td><strong>Session 3C — Guided Capstone, GitHub Publishing &amp; Showcase:</strong> Complete 1 of 3 starter templates (Spoilage Risk Predictor, Student Readiness Analyzer, or Clean Energy Estimator), push to GitHub, and present pod lightning demos.</td>
+              </tr>
+            </tbody>
+          </table>
+          <div class="materials-row">
+            <a class="resource-link" href="https://github.com/Oxibee/abuja-python-ai-workshop-2027/blob/main/day3-python-applied-ai/day3_01_scikit_learn_ml_pipeline.ipynb" target="_blank" rel="noopener">Notebook 3A (ML)</a>
+            <a class="resource-link" href="https://github.com/Oxibee/abuja-python-ai-workshop-2027/blob/main/day3-python-applied-ai/day3_02_applied_ai_and_responsible_python.ipynb" target="_blank" rel="noopener">Notebook 3B (Applied AI)</a>
+            <a class="resource-link" href="https://github.com/Oxibee/abuja-python-ai-workshop-2027/tree/main/day3-python-applied-ai/capstone-templates" target="_blank" rel="noopener">3 Capstone Templates</a>
+            <a class="resource-link" href="https://github.com/Oxibee/abuja-python-ai-workshop-2027/blob/main/day3-python-applied-ai/worksheet_day3.md" target="_blank" rel="noopener">Day 3 Worksheet</a>
+            <a class="resource-link" href="https://github.com/Oxibee/abuja-python-ai-workshop-2027/blob/main/slides/day3_applied_ai_and_ml.md" target="_blank" rel="noopener">Day 3 Slides</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="mentors" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Mentorship Model &amp; Organizing Team</h2>
+          <p>
+            Hands-on coding works best with fast, friendly troubleshooting. Participants are organized into <strong>5 learning pods of 9–10 attendees</strong>, each supported by a dedicated local Python mentor (≥1:10 mentor-to-participant ratio).
+          </p>
+        </div>
+
+        <div class="two-col">
+          <article class="panel">
+            <h3>Lead Organizer &amp; Instructor</h3>
+            <p style="margin-top:0; color:var(--ink-muted);">
+              Hosted by <strong>Oxibee</strong>, led by an Abuja-based engineer (M.Eng. Bio-Processing &amp; Food Engineering) and Python/AI/ML educator with prior experience delivering free multi-day beginner-to-intermediate Python training for Nigerian learners.
+            </p>
+            <p style="margin-bottom:0; color:var(--ink-muted);">
+              <strong>Local partnerships:</strong> We are actively collaborating with Abuja Python community volunteers, academic stakeholders, and local partners to deliver an accessible, community-first learning experience.
+            </p>
+          </article>
+
+          <article class="panel">
+            <h3>Volunteer as a Mentor or Partner</h3>
+            <p style="margin-top:0; color:var(--ink-muted);">
+              Comfortable debugging beginner Python, Pandas, or <code>scikit-learn</code>? We are assembling 5 Abuja-based volunteer mentors (plus local venue and community partners) for 10–12 June 2027.
+            </p>
+            <a class="btn btn-secondary btn-sm" href="mailto:chat.oxibee@gmail.com?subject=Mentor%20%2F%20Partner%20Interest%20-%20Abuja%20Python%20%26%20AI%20Workshop%202027">Contact Oxibee Team</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="waitlist" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Pre-Register / Join the Waitlist</h2>
+          <p>
+            Final venue details in Abuja and seat confirmations will be announced in <strong>March 2027</strong>. Join the interest list now to receive early access when seat confirmation opens.
+          </p>
+        </div>
+
+        <div class="waitlist-grid">
+          <form class="panel" id="waitlist-form">
+            <div class="form-group">
+              <label for="applicant-name">Full Name</label>
+              <input id="applicant-name" name="name" type="text" required placeholder="e.g. Amina Yusuf" />
+            </div>
+            <div class="form-group">
+              <label for="applicant-email">Email Address</label>
+              <input id="applicant-email" name="email" type="email" required placeholder="you@example.com" />
+            </div>
+            <div class="form-group">
+              <label for="applicant-role">Current Background</label>
+              <select id="applicant-role" name="role">
+                <option value="Undergraduate Student">Undergraduate Student (Abuja)</option>
+                <option value="Postgraduate Student">Postgraduate Student</option>
+                <option value="NYSC Corps Member">NYSC Corps Member</option>
+                <option value="Early-Career STEM / Professional">Early-Career STEM / Professional</option>
+                <option value="Volunteer Mentor">Volunteer Mentor</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="applicant-level">Current Python Experience</label>
+              <select id="applicant-level" name="level">
+                <option value="Complete Beginner">Complete Beginner (No prior coding)</option>
+                <option value="Some Basics">Some Basics (Variables/loops)</option>
+                <option value="Intermediate">Intermediate (Interested in Pandas &amp; ML)</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn-primary" id="waitlist-submit">Send Pre-Registration Email</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+
+          <aside class="panel">
+            <h3>How Registration Works</h3>
+            <ul class="clean-list">
+              <li><strong>Cost:</strong> 100% Free to attend (45–50 seats).</li>
+              <li><strong>Timeline:</strong> Waitlist open now → Venue &amp; confirmed seats announced in <strong>March 2027</strong> → Pre-workshop setup guide sent in <strong>May 2027</strong>.</li>
+              <li><strong>Direct Email:</strong> Prefer to write directly? Email <a href="mailto:chat.oxibee@gmail.com">chat.oxibee@gmail.com</a> with your name, background, and Python level.</li>
+              <li><strong>Printable Cheat Sheet:</strong> Preview our <a href="https://github.com/Oxibee/abuja-python-ai-workshop-2027/blob/main/python_quick_reference_cheatsheet.md" target="_blank" rel="noopener">1-page Python Quick Reference</a>.</li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="border-bottom: none;">
+      <div class="container">
+        <div class="coc-banner">
+          <div>
+            <h2 style="font-size:1.3rem; margin-bottom:0.2rem;">Code of Conduct &amp; Safe Learning Environment</h2>
+            <p>
+              All attendees, mentors, and organizers must follow our enforceable Code of Conduct. Report any concern confidentially to <a href="mailto:chat.oxibee@gmail.com?subject=Code%20of%20Conduct%20Report">chat.oxibee@gmail.com</a>.
+            </p>
+          </div>
+          <a class="btn btn-secondary" href="code-of-conduct.html">Read Full Code of Conduct</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <div>
+        <strong>Abuja Python &amp; Applied AI Workshop 2027</strong> · Organized by <strong>Oxibee</strong> · Abuja, Nigeria
+      </div>
+      <div class="footer-links">
+        <a href="code-of-conduct.html">Code of Conduct</a>
+        <a href="https://github.com/Oxibee/abuja-python-ai-workshop-2027" target="_blank" rel="noopener">GitHub Repository</a>
+        <a href="mailto:chat.oxibee@gmail.com">chat.oxibee@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
