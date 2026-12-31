@@ -8,6 +8,7 @@
 - **Target Participants:** 45–50 undergraduate & postgraduate students, NYSC members, and early-career STEM learners across Abuja
 - **Mentorship Ratio:** **5 dedicated mentors** (1 mentor per 9–10 participants, structured in 5 learning pods)
 - **Public Event Website:** https://oxibee.github.io/abuja-python-ai-workshop-2027/
+- **Sponsorship Prospectus:** https://oxibee.github.io/abuja-python-ai-workshop-2027/sponsors.html ([Markdown copy](SPONSORSHIP_PROSPECTUS.md))
 - **Contact & Code of Conduct Reporting:** `iblessingozioma@gmail.com`
 
 ---
