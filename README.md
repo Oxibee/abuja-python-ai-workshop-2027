@@ -4,11 +4,11 @@
 
 - **Dates:** Thursday–Saturday, **10–12 June 2027** (09:00 – 16:30 WAT daily | **6.5 instruction hours/day**, **19.5 hours total**)
 - **Location:** **Abuja, FCT, Nigeria** *(Exact venue TBA — confirmed venue details will be shared with registered participants in March 2027)*
-- **Organizer:** **Oxibee**
+- **Lead Organizer:** **Blessing Iwuchukwu**
 - **Target Participants:** 45–50 undergraduate & postgraduate students, NYSC members, and early-career STEM learners across Abuja
 - **Mentorship Ratio:** **5 dedicated mentors** (1 mentor per 9–10 participants, structured in 5 learning pods)
 - **Public Event Website:** https://oxibee.github.io/abuja-python-ai-workshop-2027/
-- **Contact & Code of Conduct Reporting:** `chat.oxibee@gmail.com`
+- **Contact & Code of Conduct Reporting:** `iblessingozioma@gmail.com`
 
 ---
 
@@ -88,7 +88,7 @@ Every notebook also includes a one-click **Open in Colab** badge so participants
 
 ## Code of Conduct
 
-All attendees, mentors, and organizers must adhere to our [Code of Conduct](CODE_OF_CONDUCT.md). To report an issue or ask questions, email **`chat.oxibee@gmail.com`**.
+All attendees, mentors, and organizers must adhere to our [Code of Conduct](CODE_OF_CONDUCT.md). To report an issue or ask questions, email **`iblessingozioma@gmail.com`**.
 
 ## License
 

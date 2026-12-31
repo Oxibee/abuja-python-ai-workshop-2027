@@ -1,6 +1,6 @@
 # Day 3 Worksheet — Applied Machine Learning & Capstone Checklist
 
-**Abuja Python & Applied AI Workshop 2027** | Organized by **Oxibee**  
+**Abuja Python & Applied AI Workshop 2027** | Organized by **Blessing Iwuchukwu**  
 **Date:** Saturday, 12 June 2027
 
 ---

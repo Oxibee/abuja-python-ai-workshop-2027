@@ -1,6 +1,6 @@
 # Day 3 Slides — Applied Machine Learning & Practical AI with Python
 
-**Abuja Python & Applied AI Workshop 2027** | Organized by **Oxibee**  
+**Abuja Python & Applied AI Workshop 2027** | Organized by **Blessing Iwuchukwu**  
 **Date:** Saturday, 12 June 2027 | **09:00 – 16:30 WAT**
 
 ---

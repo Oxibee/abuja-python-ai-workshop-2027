@@ -1,6 +1,6 @@
 # Day 2 Slides — Intermediate Python & Data Workflows
 
-**Abuja Python & Applied AI Workshop 2027** | Organized by **Oxibee**  
+**Abuja Python & Applied AI Workshop 2027** | Organized by **Blessing Iwuchukwu**  
 **Date:** Friday, 11 June 2027 | **09:00 – 16:30 WAT**
 
 ---

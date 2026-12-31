@@ -1,8 +1,8 @@
 # Code of Conduct
 
 **Abuja Python & Applied AI Workshop 2027**  
-**Organizer:** Oxibee  
-**Contact & Reporting Email:** `chat.oxibee@gmail.com`
+**Lead Organizer:** Blessing Iwuchukwu  
+**Contact & Reporting Email:** `iblessingozioma@gmail.com`
 
 ---
 
@@ -28,7 +28,7 @@ Unacceptable behavior includes, but is not limited to:
 
 ## 4. Reporting & Enforcement Procedure
 If you experience or witness behavior that violates this Code of Conduct, or have any safety concern, please report it immediately through either of these channels:
-- **Email (monitored before, during, and after the workshop):** `chat.oxibee@gmail.com` (Subject: *Code of Conduct Report*)
+- **Email (monitored before, during, and after the workshop):** `iblessingozioma@gmail.com` (Subject: *Code of Conduct Report*)
 - **In-Person at the Venue:** Speak privately with the Lead Organizer or any designated Pod Mentor wearing an Organizer/Mentor badge.
 
 All reports will be treated **confidentially** and reviewed promptly by the organizing team. Anyone asked to stop unacceptable behavior is expected to comply immediately. Organizers reserve the right to take any action deemed appropriate—including a private warning, removal from a mentor pod, or permanent expulsion from the workshop and associated online spaces—to protect the safety and well-being of all attendees.

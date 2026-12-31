@@ -1,6 +1,6 @@
 # Day 1 Worksheet — Python Foundations & Problem Solving
 
-**Abuja Python & Applied AI Workshop 2027** | Organized by **Oxibee**  
+**Abuja Python & Applied AI Workshop 2027** | Organized by **Blessing Iwuchukwu**  
 **Date:** Thursday, 10 June 2027 | **Pod Mentor:** `________________`
 
 ---

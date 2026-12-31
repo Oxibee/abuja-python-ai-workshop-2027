@@ -1,6 +1,6 @@
 # Day 1 Slides — Python Foundations & Problem Solving
 
-**Abuja Python & Applied AI Workshop 2027** | Organized by **Oxibee**  
+**Abuja Python & Applied AI Workshop 2027** | Organized by **Blessing Iwuchukwu**  
 **Date:** Thursday, 10 June 2027 | **09:00 – 16:30 WAT**
 
 ---
@@ -9,7 +9,7 @@
 - **Goal:** Go from Python fundamentals to building real-world data & AI scripts in 3 days.
 - **Format:** 100% hands-on — write code in every session.
 - **Learning Pods:** 5 mentor pods (1 mentor per 9–10 attendees).
-- **Code of Conduct:** Everyone deserves a welcoming, harassment-free learning space. Report concerns anytime to `chat.oxibee@gmail.com` or any pod mentor.
+- **Code of Conduct:** Everyone deserves a welcoming, harassment-free learning space. Report concerns anytime to `iblessingozioma@gmail.com` or any pod mentor.
 
 ---
 

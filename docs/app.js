@@ -27,7 +27,7 @@
         "Waitlist: Abuja Python & Applied AI Workshop 2027"
       );
       const body = encodeURIComponent(
-        `Hello Oxibee Team,\n\nI would like to join the waitlist for Abuja Python & Applied AI Workshop 2027 (10–12 June 2027).\n\n` +
+        `Hello Blessing,\n\nI would like to join the waitlist for Abuja Python & Applied AI Workshop 2027 (10–12 June 2027).\n\n` +
           `Full Name: ${name}\n` +
           `Email: ${email}\n` +
           `Background: ${role}\n` +
@@ -35,9 +35,9 @@
           `I agree to abide by the workshop Code of Conduct.\n`
       );
 
-      const mailtoUrl = `mailto:chat.oxibee@gmail.com?subject=${subject}&body=${body}`;
+      const mailtoUrl = `mailto:iblessingozioma@gmail.com?subject=${subject}&body=${body}`;
       statusEl.textContent =
-        "Opening your email app with your pre-registration details to chat.oxibee@gmail.com…";
+        "Opening your email app with your pre-registration details to iblessingozioma@gmail.com…";
       window.location.href = mailtoUrl;
     });
   }

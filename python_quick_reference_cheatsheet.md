@@ -1,5 +1,5 @@
 # Python & Applied AI Quick-Reference Cheat Sheet (1-Page Print)
-**Abuja Python & Applied AI Workshop 2027** | Organized by **Oxibee**
+**Abuja Python & Applied AI Workshop 2027** | Organized by **Blessing Iwuchukwu**
 
 | Topic | Essential Python Pattern |
 | :--- | :--- |
