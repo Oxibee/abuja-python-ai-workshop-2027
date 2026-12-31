@@ -67,5 +67,5 @@ df["moisture_pct"] = df["moisture_pct"].fillna(
 ---
 
 ## Slide 7: Afternoon Lab — Abuja Agri-Food EDA
-- Open `day2-python-data/day2_02_pandas_cleaning_and_visualization.ipynb` and `worksheet_day2.md`.
+- Open `day2-python-data/day2_03_pandas_cleaning_and_visualization.ipynb` and `worksheet_day2.md`.
 - Clean the 120-row dataset, answer all 5 analytical questions, and export your summary CSV & plot!

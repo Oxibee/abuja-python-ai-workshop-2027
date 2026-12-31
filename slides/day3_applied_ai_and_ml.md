@@ -52,7 +52,7 @@ pipe.fit(X_train, y_train)
 ---
 
 ## Slide 6: Afternoon Capstone & GitHub Showcase
-- Pick 1 of 3 starter templates in `day3-python-applied-ai/capstone-templates/`:
+- Open `day3-python-applied-ai/day3_03_guided_capstone_and_showcase.ipynb` or pick 1 of 3 starter scripts in `day3-python-applied-ai/capstone-templates/`:
   1. Post-Harvest Spoilage Risk Predictor
   2. Student Study Habit & Exam Readiness Analyzer
   3. Small-Scale Solar & Clean Energy Estimator

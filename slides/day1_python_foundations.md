@@ -67,6 +67,6 @@ def convert_ngn_to_usd(amount_ngn: float, rate: float = 1500.0) -> float:
 ---
 
 ## Slide 7: Afternoon Lab — Student Study & Expense CLI Tracker
-- Open `day1-python-foundations/day1_02_functions_and_cli_tracker.ipynb` and `worksheet_day1.md`.
+- Open `day1-python-foundations/day1_03_functions_and_cli_tracker.ipynb` and `worksheet_day1.md`.
 - Build: `add_entry()`, `category_totals()`, and `budget_report()`.
 - Review your code with your pod mentor before 16:30 WAT!

@@ -108,14 +108,14 @@ a:hover {
   flex-wrap: wrap;
 }
 
-.nav-links a {
+.nav-links a:not(.btn) {
   text-decoration: none;
   color: var(--ink-muted);
   font-size: 0.92rem;
   font-weight: 500;
 }
 
-.nav-links a:hover {
+.nav-links a:not(.btn):hover {
   color: var(--ink);
 }
 
@@ -139,14 +139,16 @@ a:hover {
   transform: translateY(1px);
 }
 
-.btn-primary {
+.btn-primary,
+.nav-links a.btn-primary {
   background: var(--primary);
-  color: #fff;
+  color: #ffffff;
 }
 
-.btn-primary:hover {
+.btn-primary:hover,
+.nav-links a.btn-primary:hover {
   background: var(--primary-hover);
-  color: #fff;
+  color: #ffffff;
 }
 
 .btn-secondary {

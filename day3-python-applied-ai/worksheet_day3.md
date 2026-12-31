@@ -6,7 +6,7 @@
 ---
 
 ## Part A: Model Comparison & Error Analysis (30 mins)
-Using `day3_01_scikit_learn_ml_pipeline.ipynb`:
+Using `day3_02_model_evaluation_and_applied_ai.ipynb`:
 1. Record the **test accuracy**, **precision**, and **recall** for `High Risk` batches on both:
    - Logistic Regression: Accuracy = `_____` | Recall (`High Risk`) = `_____`
    - Random Forest: Accuracy = `_____` | Recall (`High Risk`) = `_____`
@@ -14,7 +14,7 @@ Using `day3_01_scikit_learn_ml_pipeline.ipynb`:
 3. Try tuning `max_depth` (e.g., `3`, `5`, `10`) on `RandomForestClassifier` and record whether test performance improves or overfits.
 
 ## Part B: Guided Capstone Mini-Project (90 mins)
-Choose **one** starter template in `day3-python-applied-ai/capstone-templates/`:
+Open `day3_03_guided_capstone_and_showcase.ipynb` (or choose **one** starter script in `day3-python-applied-ai/capstone-templates/`):
 - **Option 1:** `template_1_spoilage_risk_predictor.py` — Post-harvest spoilage classifier & advisory generator
 - **Option 2:** `template_2_student_performance_analyzer.py` — Study-habit & exam readiness analyzer
 - **Option 3:** `template_3_clean_energy_estimator.py` — Small-scale solar/biomass energy sizing & savings estimator
